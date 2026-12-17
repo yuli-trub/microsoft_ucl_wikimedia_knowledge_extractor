@@ -1,5 +1,8 @@
 # Wikimedia Multimodal Knowledge Extraction and Retrieval System
 
+MSc Computer Science thesis at UCL, built with Microsoft (2024). Featured on the
+[Microsoft Educator Developer Blog](https://techcommunity.microsoft.com/blog/educatordeveloperblog/enhancing-retrieval-augmented-generation-with-a-multimodal-knowledge-extraction-/4241375).
+
 ## Overview
 
 This project implements a multimodal knowledge extraction and retrieval system designed to pull data from Wikimedia sources, preprocess it, and store it in structured formats to enable efficient querying and retrieval. The system integrates LlamaIndex for indexing and retrieval, Neo4j for graph-based storage, and Qdrant for vector-based storage. It supports the processing of both text and images, allowing for complex multimodal queries and retrieval tasks.
